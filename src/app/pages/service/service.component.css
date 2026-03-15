@@ -1,0 +1,23 @@
+.service-item {
+  transition: 0.5s;
+  overflow: hidden;
+}
+
+.service-content-inner a.h4 {
+  color: var(--bs-dark);
+  transition: 0.5s;
+}
+
+.service-content-inner a.h4:hover {
+  color: var(--bs-primary);
+}
+
+.form-select:focus {
+  box-shadow: none;
+  border-color: var(--bs-primary);
+}
+
+.form-control:focus {
+  box-shadow: none;
+  border-color: var(--bs-primary);
+}

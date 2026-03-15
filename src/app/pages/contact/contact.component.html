@@ -1,0 +1,62 @@
+<div class="container-fluid bg-breadcrumb">
+  <div class="container text-center py-5" style="max-width: 900px;">
+    <h4 class="text-white display-4 mb-4">Contact Us</h4>
+    <ol class="breadcrumb d-flex justify-content-center mb-0">
+      <li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+      <li class="breadcrumb-item active text-primary">Contact</li>
+    </ol>
+  </div>
+</div>
+
+<div class="container-fluid contact bg-light py-5">
+  <div class="container py-5">
+    <div class="text-center mx-auto pb-5" style="max-width: 800px;">
+      <h4 class="text-primary">Contact Us</h4>
+      <h1 class="display-4 mb-4">If you have any comments please apply now</h1>
+    </div>
+    <div class="row g-5">
+      <div class="col-xl-6">
+        <img src="assets/img/contact-img.png" class="img-fluid w-100" alt="">
+      </div>
+      <div class="col-xl-6">
+        <form (ngSubmit)="onSubmit()">
+          <div class="row g-3">
+            <div class="col-lg-12 col-xl-6">
+              <div class="form-floating">
+                <input type="text" class="form-control border-0" [(ngModel)]="contactForm.name" name="name" placeholder="Your Name">
+                <label>Your Name</label>
+              </div>
+            </div>
+            <div class="col-lg-12 col-xl-6">
+              <div class="form-floating">
+                <input type="email" class="form-control border-0" [(ngModel)]="contactForm.email" name="email" placeholder="Your Email">
+                <label>Your Email</label>
+              </div>
+            </div>
+            <div class="col-lg-12 col-xl-6">
+              <div class="form-floating">
+                <input type="tel" class="form-control border-0" [(ngModel)]="contactForm.phone" name="phone" placeholder="Your Phone">
+                <label>Your Phone</label>
+              </div>
+            </div>
+            <div class="col-lg-12 col-xl-6">
+              <div class="form-floating">
+                <input type="text" class="form-control border-0" [(ngModel)]="contactForm.subject" name="subject" placeholder="Subject">
+                <label>Subject</label>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="form-floating">
+                <textarea class="form-control border-0" [(ngModel)]="contactForm.message" name="message" placeholder="Message" style="height: 120px"></textarea>
+                <label>Message</label>
+              </div>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary w-100 py-3">Send Message</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

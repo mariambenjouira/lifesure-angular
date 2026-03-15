@@ -1,0 +1,38 @@
+<div class="container-fluid bg-breadcrumb">
+  <div class="container text-center py-5" style="max-width: 900px;">
+    <h4 class="text-white display-4 mb-4">Our Team</h4>
+    <ol class="breadcrumb d-flex justify-content-center mb-0">
+      <li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+      <li class="breadcrumb-item active text-primary">Team</li>
+    </ol>
+  </div>
+</div>
+
+<div class="container-fluid team py-5">
+  <div class="container py-5">
+    <div class="text-center mx-auto pb-5" style="max-width: 800px;">
+      <h4 class="text-primary">Our Team</h4>
+      <h1 class="display-4 mb-4">Meet Our Expert Team Members</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-xl-3" *ngFor="let member of teamMembers; let i = index">
+        <div class="team-item">
+          <div class="team-img">
+            <img [src]="'assets/img/team-' + (i+1) + '.jpg'" class="img-fluid rounded-top w-100" [alt]="member.name">
+            <div class="team-icon">
+              <a class="btn btn-primary btn-sm-square rounded-pill mb-2" href=""><i class="fab fa-facebook-f"></i></a>
+              <a class="btn btn-primary btn-sm-square rounded-pill mb-2" href=""><i class="fab fa-twitter"></i></a>
+              <a class="btn btn-primary btn-sm-square rounded-pill mb-2" href=""><i class="fab fa-linkedin-in"></i></a>
+              <a class="btn btn-primary btn-sm-square rounded-pill mb-0" href=""><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+          <div class="team-title p-4">
+            <h4 class="mb-0">{{ member.name }}</h4>
+            <p class="mb-0">{{ member.role }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
